@@ -27,5 +27,3 @@ Abrí `index.html` directamente en el navegador, o serví la carpeta con cualqui
 
 - WhatsApp: `+506 8658 2399` (`50686582399` en los enlaces).
 - Instagram: https://www.instagram.com/fmsolutionscr/
-
-Las respuestas de las preguntas frecuentes quedan entre corchetes hasta confirmar la información con el cliente.
